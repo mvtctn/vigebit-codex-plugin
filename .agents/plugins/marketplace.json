@@ -1,0 +1,20 @@
+{
+  "name": "vigebit",
+  "interface": {
+    "displayName": "Vigebit"
+  },
+  "plugins": [
+    {
+      "name": "vigebit-deploy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vigebit-deploy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

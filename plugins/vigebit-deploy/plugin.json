@@ -1,0 +1,69 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vigebit-deploy",
+  "version": "1.0.0",
+  "description": "Deploy Next.js, Vite, and static web apps to Vigebit with local Artifact-First builds, PostgreSQL & VibeDB, VibeAuth, encrypted .vault secrets, and instant rollbacks.",
+  "author": {
+    "name": "Vigebit",
+    "email": "support@vigebit.com",
+    "url": "https://vigebit.com"
+  },
+  "homepage": "https://vigebit.com/guide/mcp",
+  "repository": "https://github.com/mvtctn/vigebit-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "vigebit",
+    "vibegit",
+    "deploy",
+    "hosting",
+    "nextjs",
+    "vite",
+    "postgresql",
+    "vibedb",
+    "vibeauth",
+    "vault",
+    "paas",
+    "rollback"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/vigebit-deploy/SKILL.md",
+      "interface": {
+        "displayName": "Vigebit Deploy",
+        "shortDescription": "Deploy web apps to Vigebit",
+        "longDescription": "Build and deploy full-stack Next.js, Vite, React, Vue, Svelte, Astro, and static web apps directly to Vigebit with Artifact-First local builds (zero server build CPU, < 35 MB bundle budget), managed PostgreSQL and VibeDB tables, VibeAuth end-user login, VibeFiles secure uploads, AES-256-GCM encrypted .vault secrets with Zero-Leak API proxying, Vercel migration audits, runtime logs, and 1-second rollbacks. Designed for web developers and AI coding workflows using Codex and ChatGPT.",
+        "developerName": "Vigebit",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://vigebit.com",
+        "supportURL": "https://vigebit.com/support",
+        "privacyPolicyURL": "https://vigebit.com/privacy",
+        "termsOfServiceURL": "https://vigebit.com/legal",
+        "defaultPrompt": [
+          "Check my Vigebit login and deploy this project live",
+          "Migrate this Vercel Next.js project to Vigebit with encrypted vault secrets",
+          "Create PostgreSQL or VibeDB tables for my app and deploy it to Vigebit"
+        ],
+        "brandColor": "#0A0A0A",
+        "brandColorDark": "#FFFFFF",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/icon-dark.png",
+        "composerIcon": "./assets/icon-light.png",
+        "composerIconDark": "./assets/icon-dark.png"
+      },
+      "publication": {
+        "release_notes": "Initial release of Vigebit Deploy for Codex and ChatGPT with deploy, database, vault, and Vercel migration skills.",
+        "translations": {
+          "vi-VN": {
+            "subtitle": "Deploy web app lên Vigebit",
+            "description": "Xây dựng và deploy ứng dụng web Next.js, Vite, React, Vue, Svelte, Astro và web tĩnh lên Vigebit với kiến trúc Artifact-First (0% CPU build trên server), PostgreSQL & VibeDB, VibeAuth, VibeFiles, kho bí mật .vault mã hóa AES-256-GCM, chuyển đổi từ Vercel và rollback trong 1 giây."
+          }
+        }
+      }
+    }
+  }
+}
